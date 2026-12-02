@@ -1,0 +1,1 @@
+IMPORTANT: This ZIP is a public static website starter. Do not put passwords, API keys, private tokens, or customer records in it. Read docs/SECURITY.md before enabling a form or webhook.
